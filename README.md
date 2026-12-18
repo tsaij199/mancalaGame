@@ -3,6 +3,11 @@
 
 A two-player Mancala game in Java Swing, built around the MVC architecture with the Observer and Strategy design patterns.
 
+## Use Cases and Design Diagrams
+- Class diagram: docs/mancala_class_diagram.png
+- Sequence diagram: docs/sequence_diagram.png
+- Use cases: docs/use_cases.pdf
+
 ## Features
 - Choice of board style (Wood or Metal) and starting stones per pit (3 or 4).
 - Undo up to 3 times per turn, so a player can review a move before confirming it.
@@ -28,7 +33,7 @@ Or open the project in an IDE such as VS Code, Eclipse, or IntelliJ and run `Man
 - **Sowing:** Stones are dropped one per hole, counterclockwise, starting with the next pit.
   - Drop a stone into your own store when you pass it.
   - Skip your opponent's store.
-- **Free turn**: If your last stone lands in your own store, you go again immediately. No confirmation is needed.
+- **Free turn:** If your last stone lands in your own store, you go again immediately. No confirmation is needed.
 - **Capture:** If your last stone lands in an empty pit on your side, you capture it plus all stones in the opposite pit and move them to your store.
 - **Game end:** The game ends when all pits on one side are empty. The other player moves their remaining stones into their own store.
 - **Winner:** The player with the most stones in their store wins.
